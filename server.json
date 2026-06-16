@@ -1,24 +1,26 @@
 {
   "matches": [
     {
-      "teams": "بث مباشر رياضي",
+      "teams": "IPTV NONO",
       "time": "مستمر",
       "channel": "مجموعة القنوات"
     }
   ],
   "channels": [
-    { "name": "beIN Sport 1", "url": "http://live-k24.rhcloud.com/BeinSport/BeinSport.m3u8?ch=1", "logo": "⚽" },
-    { "name": "beIN Sport 2", "url": "http://live-k24.rhcloud.com/BeinSport/BeinSport.m3u8?ch=2", "logo": "⚽" },
-    { "name": "beIN Sport 3", "url": "http://live-k24.rhcloud.com/BeinSport/BeinSport.m3u8?ch=3", "logo": "⚽" },
-    { "name": "beIN Sport 4", "url": "http://live-k24.rhcloud.com/BeinSport/BeinSport.m3u8?ch=4", "logo": "⚽" },
-    { "name": "beIN Sport 5", "url": "http://live-k24.rhcloud.com/BeinSport/BeinSport.m3u8?ch=5", "logo": "⚽" },
-    { "name": "beIN Sport 6", "url": "http://live-k24.rhcloud.com/BeinSport/BeinSport.m3u8?ch=6", "logo": "⚽" },
-    { "name": "beIN Sport 7", "url": "http://live-k24.rhcloud.com/BeinSport/BeinSport.m3u8?ch=7", "logo": "⚽" },
-    { "name": "beIN Sport 8", "url": "http://live-k24.rhcloud.com/BeinSport/BeinSport.m3u8?ch=8", "logo": "⚽" },
-    { "name": "beIN Sport 9", "url": "http://live-k24.rhcloud.com/BeinSport/BeinSport.m3u8?ch=9", "logo": "⚽" },
-    { "name": "beIN Sport 10", "url": "http://live-k24.rhcloud.com/BeinSport/BeinSport.m3u8?ch=10", "logo": "⚽" },
-    { "name": "Sky Sports 1", "url": "http://live-k24.rhcloud.com/Sport/Sport.m3u8?ch=sky1", "logo": "📡" },
-    { "name": "Sky Sports 2", "url": "http://live-k24.rhcloud.com/Sport/Sport.m3u8?ch=sky2", "logo": "📡" },
-    { "name": "Sky Sports 3", "url": "http://live-k24.rhcloud.com/Sport/Sport.m3u8?ch=sky3", "logo": "📡" }
+    {
+      "name": "Al Jazeera",
+      "url": "https://live-hls-web-aje.getaj.net/AJE/index.m3u8",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Aljazeera_logo.svg"
+    },
+    {
+      "name": "Al Arabiya",
+      "url": "https://live-arabiya.cdn.mangomolo.com/arabiya/arabiya/playlist.m3u8",
+      "logo": "https://upload.wikimedia.org/wikipedia/ar/5/52/Al-Arabiya_Logo.png"
+    },
+    {
+      "name": "Sky News Arabia",
+      "url": "https://live-skynewsarabia.cdn.mangomolo.com/skynewsarabia/skynewsarabia/playlist.m3u8",
+      "logo": "https://upload.wikimedia.org/wikipedia/ar/a/a2/Sky_News_Arabia_logo.png"
+    }
   ]
 }
