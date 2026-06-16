@@ -1,0 +1,31 @@
+{
+  "channels": [
+    {
+      "name": "beIN SPORTS 1 HD",
+      "url": "https://iptv4sat.com/wp-json/wp/v2/posts?slug=bein-sports-1",
+      "logo": "⚽"
+    },
+    {
+      "name": "beIN SPORTS 2 HD",
+      "url": "https://iptv4sat.com/wp-json/wp/v2/posts?slug=bein-sports-2",
+      "logo": "🥈"
+    },
+    {
+      "name": "قناة الكأس الرياضية",
+      "url": "https://example.com/alkass.m3u8",
+      "logo": "🏆"
+    }
+  ],
+  "matches": [
+    {
+      "teams": "ريال مدريد 🆚 برشلونة",
+      "time": "09:00 مساءً",
+      "channel": "beIN SPORTS 1 HD"
+    },
+    {
+      "teams": "الهلال 🆚 النصر",
+      "time": "07:30 مساءً",
+      "channel": "قناة الكأس الرياضية"
+    }
+  ]
+}
