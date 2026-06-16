@@ -1,71 +1,24 @@
 {
   "matches": [
     {
-      "teams": "جاري تحديث جدول مباريات اليوم مباشر",
+      "teams": "بث مباشر رياضي",
       "time": "مستمر",
-      "channel": "beIN SPORTS"
+      "channel": "مجموعة القنوات"
     }
   ],
   "channels": [
-    {
-      "name": "beIN SPORTS NEWS HD",
-      "url": "https://iptv4sat.com/wp-json/wp/v2/posts?slug=bein-sports-news",
-      "logo": "📺"
-    },
-    {
-      "name": "beIN SPORTS 1 HD",
-      "url": "https://iptv4sat.com/wp-json/wp/v2/posts?slug=bein-sports-1",
-      "logo": "⚽"
-    },
-    {
-      "name": "beIN SPORTS 2 HD",
-      "url": "https://iptv4sat.com/wp-json/wp/v2/posts?slug=bein-sports-2",
-      "logo": "⚽"
-    },
-    {
-      "name": "beIN SPORTS 3 HD",
-      "url": "https://iptv4sat.com/wp-json/wp/v2/posts?slug=bein-sports-3",
-      "logo": "⚽"
-    },
-    {
-      "name": "beIN SPORTS 4 HD",
-      "url": "https://iptv4sat.com/wp-json/wp/v2/posts?slug=bein-sports-4",
-      "logo": "⚽"
-    },
-    {
-      "name": "beIN SPORTS 5 HD",
-      "url": "https://iptv4sat.com/wp-json/wp/v2/posts?slug=bein-sports-5",
-      "logo": "⚽"
-    },
-    {
-      "name": "beIN SPORTS 6 HD",
-      "url": "https://iptv4sat.com/wp-json/wp/v2/posts?slug=bein-sports-6",
-      "logo": "⚽"
-    },
-    {
-      "name": "beIN SPORTS 7 HD",
-      "url": "https://iptv4sat.com/wp-json/wp/v2/posts?slug=bein-sports-7",
-      "logo": "⚽"
-    },
-    {
-      "name": "beIN SPORTS 8 HD",
-      "url": "https://iptv4sat.com/wp-json/wp/v2/posts?slug=bein-sports-8",
-      "logo": "⚽"
-    },
-    {
-      "name": "beIN SPORTS 9 HD",
-      "url": "https://iptv4sat.com/wp-json/wp/v2/posts?slug=bein-sports-9",
-      "logo": "⚽"
-    },
-    {
-      "name": "beIN SPORTS EXTRA 1",
-      "url": "https://iptv4sat.com/wp-json/wp/v2/posts?slug=bein-sports-extra-1",
-      "logo": "⭐"
-    },
-    {
-      "name": "beIN SPORTS EXTRA 2",
-      "url": "https://iptv4sat.com/wp-json/wp/v2/posts?slug=bein-sports-extra-2",
-      "logo": "⭐"
-    }
+    { "name": "beIN Sport 1", "url": "http://live-k24.rhcloud.com/BeinSport/BeinSport.m3u8?ch=1", "logo": "⚽" },
+    { "name": "beIN Sport 2", "url": "http://live-k24.rhcloud.com/BeinSport/BeinSport.m3u8?ch=2", "logo": "⚽" },
+    { "name": "beIN Sport 3", "url": "http://live-k24.rhcloud.com/BeinSport/BeinSport.m3u8?ch=3", "logo": "⚽" },
+    { "name": "beIN Sport 4", "url": "http://live-k24.rhcloud.com/BeinSport/BeinSport.m3u8?ch=4", "logo": "⚽" },
+    { "name": "beIN Sport 5", "url": "http://live-k24.rhcloud.com/BeinSport/BeinSport.m3u8?ch=5", "logo": "⚽" },
+    { "name": "beIN Sport 6", "url": "http://live-k24.rhcloud.com/BeinSport/BeinSport.m3u8?ch=6", "logo": "⚽" },
+    { "name": "beIN Sport 7", "url": "http://live-k24.rhcloud.com/BeinSport/BeinSport.m3u8?ch=7", "logo": "⚽" },
+    { "name": "beIN Sport 8", "url": "http://live-k24.rhcloud.com/BeinSport/BeinSport.m3u8?ch=8", "logo": "⚽" },
+    { "name": "beIN Sport 9", "url": "http://live-k24.rhcloud.com/BeinSport/BeinSport.m3u8?ch=9", "logo": "⚽" },
+    { "name": "beIN Sport 10", "url": "http://live-k24.rhcloud.com/BeinSport/BeinSport.m3u8?ch=10", "logo": "⚽" },
+    { "name": "Sky Sports 1", "url": "http://live-k24.rhcloud.com/Sport/Sport.m3u8?ch=sky1", "logo": "📡" },
+    { "name": "Sky Sports 2", "url": "http://live-k24.rhcloud.com/Sport/Sport.m3u8?ch=sky2", "logo": "📡" },
+    { "name": "Sky Sports 3", "url": "http://live-k24.rhcloud.com/Sport/Sport.m3u8?ch=sky3", "logo": "📡" }
   ]
 }
